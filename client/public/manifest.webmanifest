@@ -1,0 +1,32 @@
+{
+  "id": "/",
+  "name": "CovrIQ",
+  "short_name": "CovrIQ",
+  "description": "AI sports research and analysis workspace.",
+  "lang": "en",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#171717",
+  "background_color": "#f7f7f5",
+  "icons": [
+    {
+      "src": "/icons/covriq-ecd0c66e47-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/covriq-ecd0c66e47-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/covriq-ecd0c66e47-maskable512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
