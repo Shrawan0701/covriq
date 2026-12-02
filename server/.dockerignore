@@ -1,0 +1,6 @@
+node_modules
+.env
+.env.*
+covriq_local_db.json
+tests
+*.log
